@@ -1,0 +1,17 @@
+[build]
+publish = "dist"
+command = "npx vite build --config vite.config.netlify.ts"
+
+[build.environment]
+NODE_VERSION = "18"
+VITE_EMAILJS_PUBLIC_KEY = "8U8OWM9sgXnf_lqCY"
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
+
+[context]
+[context.production]
+[context.production.environment]
+VITE_EMAILJS_PUBLIC_KEY = "8U8OWM9sgXnf_lqCY"

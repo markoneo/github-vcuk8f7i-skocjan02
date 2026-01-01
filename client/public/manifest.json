@@ -1,0 +1,26 @@
+{
+  "name": "Škocjan Shuttle - Private Transfers to UNESCO World Heritage Caves",
+  "short_name": "Škocjan Shuttle",
+  "description": "Private shuttle transfers to Škocjan Caves from Ljubljana, Trieste, Venice & more",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "/skocjan-park-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/skocjan-park-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "orientation": "portrait-primary",
+  "lang": "en",
+  "categories": ["travel", "transport", "tourism"]
+}
